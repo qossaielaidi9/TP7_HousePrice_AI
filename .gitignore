@@ -1,0 +1,9 @@
+# Environnement Python
+.venv/
+__pycache__/
+
+# MLflow (local, ne pas versionner)
+mlflow.db
+mlflow.db-*
+mlartifacts/
+mlruns/
